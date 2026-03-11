@@ -7,7 +7,7 @@ export default defineConfig({
     port: 5173,
     proxy: {
       '/api': {
-        target: 'https://rabbittaiakshitbackend.vercel.app',
+        target: 'https://rabbitaiakshit-zf2t.vercel.app',
         changeOrigin: true,
       },
     },
